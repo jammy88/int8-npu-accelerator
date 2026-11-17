@@ -1,0 +1,35 @@
+# Simulation artifacts
+*.vcd
+*.wlf
+transcript
+work/
+*.mpf
+*.mti
+*.cr.mti
+
+# Synthesis / P&R artifacts
+*.ngc
+*.ngd
+*.ncd
+*.bit
+*.log
+*.rpt
+bitfiles/
+synth/
+par/
+
+# Python
+__pycache__/
+*.pyc
+*.pth
+.venv/
+
+# Generated data (regenerate with model/gen_weight_hex.py and image_to_hex.py)
+image_test.hex
+hardware_model.h
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
